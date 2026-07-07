@@ -1,0 +1,13 @@
+pyspark==3.5.1
+
+pyarrow>=15.0
+
+pandas>=2.2
+
+numpy>=1.26
+
+tabulate>=0.9
+
+matplotlib>=3.8
+
+psutil>=5.9
